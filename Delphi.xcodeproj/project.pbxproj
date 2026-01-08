@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4931BF052F0F2630000DAEED /* GameFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4931BF042F0F2627000DAEED /* GameFile.swift */; };
+		4931BF072F0F2687000DAEED /* ScannerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4931BF062F0F2687000DAEED /* ScannerService.swift */; };
+		4931BF092F0F28CA000DAEED /* DataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4931BF082F0F28CA000DAEED /* DataService.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		4931BEE82F0F2344000DAEED /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +33,9 @@
 		4931BEDA2F0F2343000DAEED /* Delphi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Delphi.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4931BEE72F0F2344000DAEED /* DelphiTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DelphiTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4931BEF12F0F2344000DAEED /* DelphiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DelphiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4931BF042F0F2627000DAEED /* GameFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameFile.swift; sourceTree = "<group>"; };
+		4931BF062F0F2687000DAEED /* ScannerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerService.swift; sourceTree = "<group>"; };
+		4931BF082F0F28CA000DAEED /* DataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +84,9 @@
 		4931BED12F0F2343000DAEED = {
 			isa = PBXGroup;
 			children = (
+				4931BF082F0F28CA000DAEED /* DataService.swift */,
+				4931BF042F0F2627000DAEED /* GameFile.swift */,
+				4931BF062F0F2687000DAEED /* ScannerService.swift */,
 				4931BEDC2F0F2343000DAEED /* Delphi */,
 				4931BEEA2F0F2344000DAEED /* DelphiTests */,
 				4931BEF42F0F2344000DAEED /* DelphiUITests */,
@@ -236,6 +248,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4931BF052F0F2630000DAEED /* GameFile.swift in Sources */,
+				4931BF072F0F2687000DAEED /* ScannerService.swift in Sources */,
+				4931BF092F0F28CA000DAEED /* DataService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -390,9 +405,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
@@ -432,9 +446,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
